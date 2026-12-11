@@ -43,7 +43,7 @@
 #include <mono/jit/mono-private-unstable.h>
 
 #ifndef BROWSEROS_FRAMEWORK_DIR
-#define BROWSEROS_FRAMEWORK_DIR "/usr/lib/dotnet/shared/Microsoft.NETCore.App/8.0.20"
+#define BROWSEROS_FRAMEWORK_DIR "/usr/lib/dotnet/shared/Microsoft.NETCore.App/8.0.34"
 #endif
 
 #include "pinvoke.h"

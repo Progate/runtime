@@ -1,7 +1,7 @@
 # .NET（Mono）を BrowserOS のプログラムにする
 
 BrowserOS（`wasm32-browseros-linux-musl`。Linux の syscall と musl の wasm32）の上で、Mono のランタイムを Linux の
-プログラムとして動かすための変更。上流 dotnet/runtime の v8.0.20 の上に積んでいる。
+プログラムとして動かすための変更。上流 dotnet/runtime の v8.0.34 の上に積んでいる。
 
 Mono は wasm を「ブラウザー（emscripten）」か「WASI」のどちらかとして扱い、`HOST_WASM` を OS の意味（スレッドが無い・
 シグナルが無い・mmap が無い）でも使っている。BrowserOS では OS は Linux なので、`HOST_LINUX` と `HOST_WASM` を両方立て、
