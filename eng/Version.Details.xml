@@ -1,8 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
 <Dependencies>
   <ProductDependencies>
-    <Dependency Name="Microsoft.NETCore.Runtime.ICU.Transport" Version="8.0.0-rtm.23523.2">
+    <Dependency Name="Microsoft.NETCore.Runtime.ICU.Transport" Version="8.0.0-rtm.26505.4">
       <Uri>https://github.com/dotnet/icu</Uri>
-      <Sha>e76010c828e5913da4b6a5332f4d8b14f660dd88</Sha>
+      <Sha>d691c320a3fd6069bc95a9d8b3bac66a7a4104a7</Sha>
     </Dependency>
     <Dependency Name="System.Net.MsQuic.Transport" Version="8.0.0-alpha.1.23527.1">
       <Uri>https://github.com/dotnet/msquic</Uri>
@@ -85,24 +86,24 @@
       <Sha>02fe27cd6a9b001c8feb7938e6ef4b3799745759</Sha>
       <SourceBuild RepoName="command-line-api" ManagedOnly="true" />
     </Dependency>
-    <Dependency Name="Microsoft.DotNet.Cecil" Version="0.11.4-alpha.23509.2">
+    <Dependency Name="Microsoft.DotNet.Cecil" Version="0.11.4-alpha.26379.1">
       <Uri>https://github.com/dotnet/cecil</Uri>
-      <Sha>45dd3a73dd5b64b010c4251303b3664bb30df029</Sha>
+      <Sha>a1cb4f641df8967b3338e6f630f594ca4962b467</Sha>
       <SourceBuild RepoName="cecil" ManagedOnly="true" />
     </Dependency>
-    <Dependency Name="Microsoft.NET.Workload.Emscripten.Current.Manifest-8.0.100" Version="8.0.20">
+    <Dependency Name="Microsoft.NET.Workload.Emscripten.Current.Manifest-8.0.100" Version="8.0.34">
       <Uri>https://github.com/dotnet/emsdk</Uri>
-      <Sha>222749b48ecb0fe78f236ca9c61f6ff3b09cdc99</Sha>
+      <Sha>20528d19ab74790d1874872d9fb9377d1c458307</Sha>
     </Dependency>
-    <Dependency Name="Microsoft.SourceBuild.Intermediate.emsdk" Version="8.0.20-servicing.25418.3">
+    <Dependency Name="Microsoft.SourceBuild.Intermediate.emsdk" Version="8.0.34-servicing.26520.2">
       <Uri>https://github.com/dotnet/emsdk</Uri>
-      <Sha>222749b48ecb0fe78f236ca9c61f6ff3b09cdc99</Sha>
+      <Sha>20528d19ab74790d1874872d9fb9377d1c458307</Sha>
       <SourceBuild RepoName="emsdk" ManagedOnly="true" />
     </Dependency>
-    <Dependency Name="Microsoft.SourceBuild.Intermediate.source-build-reference-packages" Version="8.0.0-alpha.1.25269.2">
-      <Uri>https://github.com/dotnet/source-build-reference-packages</Uri>
-      <Sha>cee2d057118e3ad3c58a72a23271ad88b87d4d4d</Sha>
-      <SourceBuild RepoName="source-build-reference-packages" ManagedOnly="true" />
+    <Dependency Name="Microsoft.SourceBuild.Intermediate.source-build-assets" Version="8.0.0-alpha.1.26208.5">
+      <Uri>https://github.com/dotnet/source-build-assets</Uri>
+      <Sha>e726d9647b47c6635533d8eebfc2992749128d7e</Sha>
+      <SourceBuild RepoName="source-build-assets" ManagedOnly="true" />
     </Dependency>
     <Dependency Name="Microsoft.SourceBuild.Intermediate.source-build-externals" Version="8.0.0-alpha.1.25104.1">
       <Uri>https://github.com/dotnet/source-build-externals</Uri>
@@ -111,9 +112,9 @@
     </Dependency>
   </ProductDependencies>
   <ToolsetDependencies>
-    <Dependency Name="Microsoft.DotNet.Arcade.Sdk" Version="8.0.0-beta.25310.3">
+    <Dependency Name="Microsoft.DotNet.Arcade.Sdk" Version="8.0.0-beta.26468.3">
       <Uri>https://github.com/dotnet/arcade</Uri>
-      <Sha>2ce3f8c7b2614c2b19985b669ffcd934bc39ffd1</Sha>
+      <Sha>c0cf2702a670a20e5103532c2a4910ea7ac94ce1</Sha>
       <SourceBuild RepoName="arcade" ManagedOnly="true" />
     </Dependency>
     <Dependency Name="Microsoft.DotNet.XliffTasks" Version="1.0.0-beta.23475.1" CoherentParentDependency="Microsoft.DotNet.Arcade.Sdk">
@@ -121,121 +122,121 @@
       <Sha>73f0850939d96131c28cf6ea6ee5aacb4da0083a</Sha>
       <SourceBuild RepoName="xliff-tasks" ManagedOnly="true" />
     </Dependency>
-    <Dependency Name="Microsoft.DotNet.Helix.Sdk" Version="8.0.0-beta.25310.3">
+    <Dependency Name="Microsoft.DotNet.Helix.Sdk" Version="8.0.0-beta.26468.3">
       <Uri>https://github.com/dotnet/arcade</Uri>
-      <Sha>2ce3f8c7b2614c2b19985b669ffcd934bc39ffd1</Sha>
+      <Sha>c0cf2702a670a20e5103532c2a4910ea7ac94ce1</Sha>
     </Dependency>
-    <Dependency Name="Microsoft.DotNet.GenAPI" Version="8.0.0-beta.25310.3">
+    <Dependency Name="Microsoft.DotNet.GenAPI" Version="8.0.0-beta.26468.3">
       <Uri>https://github.com/dotnet/arcade</Uri>
-      <Sha>2ce3f8c7b2614c2b19985b669ffcd934bc39ffd1</Sha>
+      <Sha>c0cf2702a670a20e5103532c2a4910ea7ac94ce1</Sha>
     </Dependency>
-    <Dependency Name="Microsoft.DotNet.GenFacades" Version="8.0.0-beta.25310.3">
+    <Dependency Name="Microsoft.DotNet.GenFacades" Version="8.0.0-beta.26468.3">
       <Uri>https://github.com/dotnet/arcade</Uri>
-      <Sha>2ce3f8c7b2614c2b19985b669ffcd934bc39ffd1</Sha>
+      <Sha>c0cf2702a670a20e5103532c2a4910ea7ac94ce1</Sha>
     </Dependency>
-    <Dependency Name="Microsoft.DotNet.XUnitExtensions" Version="8.0.0-beta.25310.3">
+    <Dependency Name="Microsoft.DotNet.XUnitExtensions" Version="8.0.0-beta.26468.3">
       <Uri>https://github.com/dotnet/arcade</Uri>
-      <Sha>2ce3f8c7b2614c2b19985b669ffcd934bc39ffd1</Sha>
+      <Sha>c0cf2702a670a20e5103532c2a4910ea7ac94ce1</Sha>
     </Dependency>
-    <Dependency Name="Microsoft.DotNet.XUnitConsoleRunner" Version="2.5.1-beta.25310.3">
+    <Dependency Name="Microsoft.DotNet.XUnitConsoleRunner" Version="2.5.1-beta.26468.3">
       <Uri>https://github.com/dotnet/arcade</Uri>
-      <Sha>2ce3f8c7b2614c2b19985b669ffcd934bc39ffd1</Sha>
+      <Sha>c0cf2702a670a20e5103532c2a4910ea7ac94ce1</Sha>
     </Dependency>
-    <Dependency Name="Microsoft.DotNet.Build.Tasks.Archives" Version="8.0.0-beta.25310.3">
+    <Dependency Name="Microsoft.DotNet.Build.Tasks.Archives" Version="8.0.0-beta.26468.3">
       <Uri>https://github.com/dotnet/arcade</Uri>
-      <Sha>2ce3f8c7b2614c2b19985b669ffcd934bc39ffd1</Sha>
+      <Sha>c0cf2702a670a20e5103532c2a4910ea7ac94ce1</Sha>
     </Dependency>
-    <Dependency Name="Microsoft.DotNet.Build.Tasks.Packaging" Version="8.0.0-beta.25310.3">
+    <Dependency Name="Microsoft.DotNet.Build.Tasks.Packaging" Version="8.0.0-beta.26468.3">
       <Uri>https://github.com/dotnet/arcade</Uri>
-      <Sha>2ce3f8c7b2614c2b19985b669ffcd934bc39ffd1</Sha>
+      <Sha>c0cf2702a670a20e5103532c2a4910ea7ac94ce1</Sha>
     </Dependency>
-    <Dependency Name="Microsoft.DotNet.Build.Tasks.Installers" Version="8.0.0-beta.25310.3">
+    <Dependency Name="Microsoft.DotNet.Build.Tasks.Installers" Version="8.0.0-beta.26468.3">
       <Uri>https://github.com/dotnet/arcade</Uri>
-      <Sha>2ce3f8c7b2614c2b19985b669ffcd934bc39ffd1</Sha>
+      <Sha>c0cf2702a670a20e5103532c2a4910ea7ac94ce1</Sha>
     </Dependency>
-    <Dependency Name="Microsoft.DotNet.Build.Tasks.Templating" Version="8.0.0-beta.25310.3">
+    <Dependency Name="Microsoft.DotNet.Build.Tasks.Templating" Version="8.0.0-beta.26468.3">
       <Uri>https://github.com/dotnet/arcade</Uri>
-      <Sha>2ce3f8c7b2614c2b19985b669ffcd934bc39ffd1</Sha>
+      <Sha>c0cf2702a670a20e5103532c2a4910ea7ac94ce1</Sha>
     </Dependency>
-    <Dependency Name="Microsoft.DotNet.Build.Tasks.Workloads" Version="8.0.0-beta.25310.3">
+    <Dependency Name="Microsoft.DotNet.Build.Tasks.Workloads" Version="8.0.0-beta.26468.3">
       <Uri>https://github.com/dotnet/arcade</Uri>
-      <Sha>2ce3f8c7b2614c2b19985b669ffcd934bc39ffd1</Sha>
+      <Sha>c0cf2702a670a20e5103532c2a4910ea7ac94ce1</Sha>
     </Dependency>
-    <Dependency Name="Microsoft.DotNet.CodeAnalysis" Version="8.0.0-beta.25310.3">
+    <Dependency Name="Microsoft.DotNet.CodeAnalysis" Version="8.0.0-beta.26468.3">
       <Uri>https://github.com/dotnet/arcade</Uri>
-      <Sha>2ce3f8c7b2614c2b19985b669ffcd934bc39ffd1</Sha>
+      <Sha>c0cf2702a670a20e5103532c2a4910ea7ac94ce1</Sha>
     </Dependency>
-    <Dependency Name="Microsoft.DotNet.Build.Tasks.TargetFramework" Version="8.0.0-beta.25310.3">
+    <Dependency Name="Microsoft.DotNet.Build.Tasks.TargetFramework" Version="8.0.0-beta.26468.3">
       <Uri>https://github.com/dotnet/arcade</Uri>
-      <Sha>2ce3f8c7b2614c2b19985b669ffcd934bc39ffd1</Sha>
+      <Sha>c0cf2702a670a20e5103532c2a4910ea7ac94ce1</Sha>
     </Dependency>
-    <Dependency Name="Microsoft.DotNet.RemoteExecutor" Version="8.0.0-beta.25310.3">
+    <Dependency Name="Microsoft.DotNet.RemoteExecutor" Version="8.0.0-beta.26468.3">
       <Uri>https://github.com/dotnet/arcade</Uri>
-      <Sha>2ce3f8c7b2614c2b19985b669ffcd934bc39ffd1</Sha>
+      <Sha>c0cf2702a670a20e5103532c2a4910ea7ac94ce1</Sha>
     </Dependency>
-    <Dependency Name="Microsoft.DotNet.Build.Tasks.Feed" Version="8.0.0-beta.25310.3">
+    <Dependency Name="Microsoft.DotNet.Build.Tasks.Feed" Version="8.0.0-beta.26468.3">
       <Uri>https://github.com/dotnet/arcade</Uri>
-      <Sha>2ce3f8c7b2614c2b19985b669ffcd934bc39ffd1</Sha>
+      <Sha>c0cf2702a670a20e5103532c2a4910ea7ac94ce1</Sha>
     </Dependency>
-    <Dependency Name="Microsoft.DotNet.VersionTools.Tasks" Version="8.0.0-beta.25310.3">
+    <Dependency Name="Microsoft.DotNet.VersionTools.Tasks" Version="8.0.0-beta.26468.3">
       <Uri>https://github.com/dotnet/arcade</Uri>
-      <Sha>2ce3f8c7b2614c2b19985b669ffcd934bc39ffd1</Sha>
+      <Sha>c0cf2702a670a20e5103532c2a4910ea7ac94ce1</Sha>
     </Dependency>
-    <Dependency Name="Microsoft.DotNet.SharedFramework.Sdk" Version="8.0.0-beta.25310.3">
+    <Dependency Name="Microsoft.DotNet.SharedFramework.Sdk" Version="8.0.0-beta.26468.3">
       <Uri>https://github.com/dotnet/arcade</Uri>
-      <Sha>2ce3f8c7b2614c2b19985b669ffcd934bc39ffd1</Sha>
+      <Sha>c0cf2702a670a20e5103532c2a4910ea7ac94ce1</Sha>
     </Dependency>
-    <Dependency Name="System.ComponentModel.TypeConverter.TestData" Version="8.0.0-beta.25311.1">
+    <Dependency Name="System.ComponentModel.TypeConverter.TestData" Version="8.0.0-beta.26473.6">
       <Uri>https://github.com/dotnet/runtime-assets</Uri>
-      <Sha>1ef844c35b4db6c120722d0abcc64dba0d3d0685</Sha>
+      <Sha>8b1613bf9937d0f3b20090391d23dd34d9f9b9e8</Sha>
     </Dependency>
-    <Dependency Name="System.Data.Common.TestData" Version="8.0.0-beta.25311.1">
+    <Dependency Name="System.Data.Common.TestData" Version="8.0.0-beta.26473.6">
       <Uri>https://github.com/dotnet/runtime-assets</Uri>
-      <Sha>1ef844c35b4db6c120722d0abcc64dba0d3d0685</Sha>
+      <Sha>8b1613bf9937d0f3b20090391d23dd34d9f9b9e8</Sha>
     </Dependency>
-    <Dependency Name="System.Drawing.Common.TestData" Version="8.0.0-beta.25311.1">
+    <Dependency Name="System.Drawing.Common.TestData" Version="8.0.0-beta.26473.6">
       <Uri>https://github.com/dotnet/runtime-assets</Uri>
-      <Sha>1ef844c35b4db6c120722d0abcc64dba0d3d0685</Sha>
+      <Sha>8b1613bf9937d0f3b20090391d23dd34d9f9b9e8</Sha>
     </Dependency>
-    <Dependency Name="System.Formats.Tar.TestData" Version="8.0.0-beta.25311.1">
+    <Dependency Name="System.Formats.Tar.TestData" Version="8.0.0-beta.26473.6">
       <Uri>https://github.com/dotnet/runtime-assets</Uri>
-      <Sha>1ef844c35b4db6c120722d0abcc64dba0d3d0685</Sha>
+      <Sha>8b1613bf9937d0f3b20090391d23dd34d9f9b9e8</Sha>
     </Dependency>
-    <Dependency Name="System.IO.Compression.TestData" Version="8.0.0-beta.25311.1">
+    <Dependency Name="System.IO.Compression.TestData" Version="8.0.0-beta.26473.6">
       <Uri>https://github.com/dotnet/runtime-assets</Uri>
-      <Sha>1ef844c35b4db6c120722d0abcc64dba0d3d0685</Sha>
+      <Sha>8b1613bf9937d0f3b20090391d23dd34d9f9b9e8</Sha>
     </Dependency>
-    <Dependency Name="System.IO.Packaging.TestData" Version="8.0.0-beta.25311.1">
+    <Dependency Name="System.IO.Packaging.TestData" Version="8.0.0-beta.26473.6">
       <Uri>https://github.com/dotnet/runtime-assets</Uri>
-      <Sha>1ef844c35b4db6c120722d0abcc64dba0d3d0685</Sha>
+      <Sha>8b1613bf9937d0f3b20090391d23dd34d9f9b9e8</Sha>
     </Dependency>
-    <Dependency Name="System.Net.TestData" Version="8.0.0-beta.25311.1">
+    <Dependency Name="System.Net.TestData" Version="8.0.0-beta.26473.6">
       <Uri>https://github.com/dotnet/runtime-assets</Uri>
-      <Sha>1ef844c35b4db6c120722d0abcc64dba0d3d0685</Sha>
+      <Sha>8b1613bf9937d0f3b20090391d23dd34d9f9b9e8</Sha>
     </Dependency>
-    <Dependency Name="System.Private.Runtime.UnicodeData" Version="8.0.0-beta.25311.1">
+    <Dependency Name="System.Private.Runtime.UnicodeData" Version="8.0.0-beta.26473.6">
       <Uri>https://github.com/dotnet/runtime-assets</Uri>
-      <Sha>1ef844c35b4db6c120722d0abcc64dba0d3d0685</Sha>
+      <Sha>8b1613bf9937d0f3b20090391d23dd34d9f9b9e8</Sha>
     </Dependency>
-    <Dependency Name="System.Runtime.TimeZoneData" Version="8.0.0-beta.25311.1">
+    <Dependency Name="System.Runtime.TimeZoneData" Version="8.0.0-beta.26473.6">
       <Uri>https://github.com/dotnet/runtime-assets</Uri>
-      <Sha>1ef844c35b4db6c120722d0abcc64dba0d3d0685</Sha>
+      <Sha>8b1613bf9937d0f3b20090391d23dd34d9f9b9e8</Sha>
     </Dependency>
-    <Dependency Name="System.Security.Cryptography.X509Certificates.TestData" Version="8.0.0-beta.25311.1">
+    <Dependency Name="System.Security.Cryptography.X509Certificates.TestData" Version="8.0.0-beta.26473.6">
       <Uri>https://github.com/dotnet/runtime-assets</Uri>
-      <Sha>1ef844c35b4db6c120722d0abcc64dba0d3d0685</Sha>
+      <Sha>8b1613bf9937d0f3b20090391d23dd34d9f9b9e8</Sha>
     </Dependency>
-    <Dependency Name="System.Text.RegularExpressions.TestData" Version="8.0.0-beta.25311.1">
+    <Dependency Name="System.Text.RegularExpressions.TestData" Version="8.0.0-beta.26473.6">
       <Uri>https://github.com/dotnet/runtime-assets</Uri>
-      <Sha>1ef844c35b4db6c120722d0abcc64dba0d3d0685</Sha>
+      <Sha>8b1613bf9937d0f3b20090391d23dd34d9f9b9e8</Sha>
     </Dependency>
-    <Dependency Name="System.Windows.Extensions.TestData" Version="8.0.0-beta.25311.1">
+    <Dependency Name="System.Windows.Extensions.TestData" Version="8.0.0-beta.26473.6">
       <Uri>https://github.com/dotnet/runtime-assets</Uri>
-      <Sha>1ef844c35b4db6c120722d0abcc64dba0d3d0685</Sha>
+      <Sha>8b1613bf9937d0f3b20090391d23dd34d9f9b9e8</Sha>
     </Dependency>
-    <Dependency Name="Microsoft.DotNet.CilStrip.Sources" Version="8.0.0-beta.25311.1">
+    <Dependency Name="Microsoft.DotNet.CilStrip.Sources" Version="8.0.0-beta.26473.6">
       <Uri>https://github.com/dotnet/runtime-assets</Uri>
-      <Sha>1ef844c35b4db6c120722d0abcc64dba0d3d0685</Sha>
+      <Sha>8b1613bf9937d0f3b20090391d23dd34d9f9b9e8</Sha>
     </Dependency>
     <Dependency Name="runtime.linux-arm64.Microsoft.NETCore.Runtime.Mono.LLVM.Sdk" Version="16.0.5-alpha.1.25311.1" CoherentParentDependency="Microsoft.NET.Workload.Emscripten.Current.Manifest-8.0.100">
       <Uri>https://github.com/dotnet/llvm-project</Uri>
@@ -322,21 +323,21 @@
       <Uri>https://github.com/dotnet/runtime</Uri>
       <Sha>edbd5c769a19798b6955050baccf99e6797d3208</Sha>
     </Dependency>
-    <Dependency Name="Microsoft.DotNet.XHarness.TestRunners.Common" Version="8.0.0-prerelease.25270.1">
+    <Dependency Name="Microsoft.DotNet.XHarness.TestRunners.Common" Version="11.0.0-prerelease.26506.1">
       <Uri>https://github.com/dotnet/xharness</Uri>
-      <Sha>c3f3d30ca6a7630b38e061043d4489559c06d4cc</Sha>
+      <Sha>91708f0daf7d7ffc3b5d61da591c3e598c1d600e</Sha>
     </Dependency>
-    <Dependency Name="Microsoft.DotNet.XHarness.TestRunners.Xunit" Version="8.0.0-prerelease.25270.1">
+    <Dependency Name="Microsoft.DotNet.XHarness.TestRunners.Xunit" Version="11.0.0-prerelease.26506.1">
       <Uri>https://github.com/dotnet/xharness</Uri>
-      <Sha>c3f3d30ca6a7630b38e061043d4489559c06d4cc</Sha>
+      <Sha>91708f0daf7d7ffc3b5d61da591c3e598c1d600e</Sha>
     </Dependency>
-    <Dependency Name="Microsoft.DotNet.XHarness.CLI" Version="8.0.0-prerelease.25270.1">
+    <Dependency Name="Microsoft.DotNet.XHarness.CLI" Version="11.0.0-prerelease.26506.1">
       <Uri>https://github.com/dotnet/xharness</Uri>
-      <Sha>c3f3d30ca6a7630b38e061043d4489559c06d4cc</Sha>
+      <Sha>91708f0daf7d7ffc3b5d61da591c3e598c1d600e</Sha>
     </Dependency>
-    <Dependency Name="Microsoft.DotNet.PackageTesting" Version="8.0.0-beta.25310.3">
+    <Dependency Name="Microsoft.DotNet.PackageTesting" Version="8.0.0-beta.26468.3">
       <Uri>https://github.com/dotnet/arcade</Uri>
-      <Sha>2ce3f8c7b2614c2b19985b669ffcd934bc39ffd1</Sha>
+      <Sha>c0cf2702a670a20e5103532c2a4910ea7ac94ce1</Sha>
     </Dependency>
     <Dependency Name="optimization.windows_nt-x64.MIBC.Runtime" Version="1.0.0-prerelease.23566.3">
       <Uri>https://dev.azure.com/dnceng/internal/_git/dotnet-optimization</Uri>
@@ -354,13 +355,13 @@
       <Uri>https://dev.azure.com/dnceng/internal/_git/dotnet-optimization</Uri>
       <Sha>67613417f5e1af250e6ddfba79f8f2885d8e90fb</Sha>
     </Dependency>
-    <Dependency Name="Microsoft.DotNet.HotReload.Utils.Generator.BuildTool" Version="8.0.0-alpha.0.25378.2">
+    <Dependency Name="Microsoft.DotNet.HotReload.Utils.Generator.BuildTool" Version="8.0.0-alpha.0.26202.2">
       <Uri>https://github.com/dotnet/hotreload-utils</Uri>
-      <Sha>0dcc0d22fc7b9c4eb8c7ae571ae4213324b006a6</Sha>
+      <Sha>d51568ac5594873815971cb9e3e7ee2d463a01ef</Sha>
     </Dependency>
-    <Dependency Name="System.Runtime.Numerics.TestData" Version="8.0.0-beta.25311.1">
+    <Dependency Name="System.Runtime.Numerics.TestData" Version="8.0.0-beta.26473.6">
       <Uri>https://github.com/dotnet/runtime-assets</Uri>
-      <Sha>1ef844c35b4db6c120722d0abcc64dba0d3d0685</Sha>
+      <Sha>8b1613bf9937d0f3b20090391d23dd34d9f9b9e8</Sha>
     </Dependency>
     <Dependency Name="Microsoft.Net.Compilers.Toolset" Version="4.8.0-7.23566.2">
       <Uri>https://github.com/dotnet/roslyn</Uri>
@@ -400,9 +401,21 @@
       <Uri>https://dev.azure.com/dnceng/internal/_git/dotnet-optimization</Uri>
       <Sha>67613417f5e1af250e6ddfba79f8f2885d8e90fb</Sha>
     </Dependency>
-    <!-- Necessary for source-build. This allows the package to be retrieved from previously-source-built artifacts
+    <!-- NuGet dependencies are necessary for source-build. This allows the packages to be retrieved from previously-source-built artifacts
          and flow in as dependencies of the packages produced by runtime. -->
-    <Dependency Name="Nuget.ProjectModel" Version="6.2.4">
+    <Dependency Name="NuGet.Frameworks" Version="6.2.4">
+      <Uri>https://github.com/NuGet/NuGet.Client</Uri>
+      <Sha>8fef55f5a55a3b4f2c96cd1a9b5ddc51d4b927f8</Sha>
+    </Dependency>
+    <Dependency Name="NuGet.ProjectModel" Version="6.2.4">
+      <Uri>https://github.com/NuGet/NuGet.Client</Uri>
+      <Sha>8fef55f5a55a3b4f2c96cd1a9b5ddc51d4b927f8</Sha>
+    </Dependency>
+    <Dependency Name="NuGet.Versioning" Version="6.2.4">
+      <Uri>https://github.com/NuGet/NuGet.Client</Uri>
+      <Sha>8fef55f5a55a3b4f2c96cd1a9b5ddc51d4b927f8</Sha>
+    </Dependency>
+    <Dependency Name="NuGet.Packaging" Version="6.2.4">
       <Uri>https://github.com/NuGet/NuGet.Client</Uri>
       <Sha>8fef55f5a55a3b4f2c96cd1a9b5ddc51d4b927f8</Sha>
     </Dependency>
@@ -411,6 +424,18 @@
       <Sha>46a7370763921ded24dcb70c585ee97883c615d4</Sha>
     </Dependency>
     <Dependency Name="Microsoft.Build" Version="17.8.3">
+      <Uri>https://github.com/dotnet/msbuild</Uri>
+      <Sha>195e7f5a3a8e51c37d83cd9e54cb99dc3fc69c22</Sha>
+    </Dependency>
+    <Dependency Name="Microsoft.Build.Framework" Version="17.8.3">
+      <Uri>https://github.com/dotnet/msbuild</Uri>
+      <Sha>195e7f5a3a8e51c37d83cd9e54cb99dc3fc69c22</Sha>
+    </Dependency>
+    <Dependency Name="Microsoft.Build.Tasks.Core" Version="17.8.3">
+      <Uri>https://github.com/dotnet/msbuild</Uri>
+      <Sha>195e7f5a3a8e51c37d83cd9e54cb99dc3fc69c22</Sha>
+    </Dependency>
+    <Dependency Name="Microsoft.Build.Utilities.Core" Version="17.8.3">
       <Uri>https://github.com/dotnet/msbuild</Uri>
       <Sha>195e7f5a3a8e51c37d83cd9e54cb99dc3fc69c22</Sha>
     </Dependency>
